@@ -1,0 +1,4 @@
+model,silhouette
+custom_cnn,0.11004699766635895
+resnet18_scratch,0.06600053608417511
+resnet18_pre,0.07236483693122864
